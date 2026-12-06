@@ -23,7 +23,32 @@ chromadb 버전을 바꾼 뒤 이런 오류를 만났다면 이 도구가 맞습
 
 ## 설치
 
-Python 3.10 이상과 [uv](https://docs.astral.sh/uv/) 가 필요합니다(`curl -LsSf https://astral.sh/uv/install.sh | sh`). 샘플 폴더가 레포 안에 있으므로 clone 하려면 `git` 도 필요합니다.
+Python 3.10 이상이 필요합니다. PyPI 에 게시돼 있습니다(`chroma-salvage` 0.1.2). 설치 없이 [uv](https://docs.astral.sh/uv/) 로 바로 실행할 수 있습니다(`curl -LsSf https://astral.sh/uv/install.sh | sh`).
+
+```bash
+uvx chroma-salvage inspect ./chroma_db
+```
+
+명령으로 설치하려면 아래 중 하나를 쓰세요.
+
+```bash
+pipx install chroma-salvage
+# 또는
+uv tool install chroma-salvage
+chroma-salvage --version
+```
+
+출력:
+
+```text
+chroma-salvage 0.1.2
+```
+
+개발판은 `uv tool install git+https://github.com/LeeGyeongPil/chroma-salvage` 로 설치합니다.
+
+### 샘플 폴더로 따라 해 보기
+
+샘플 폴더(`tests/fixtures/`)는 레포 안에 있으므로, 아래 빠르게 시작하기는 clone 이 필요합니다(`git` 과 uv 필요).
 
 ```bash
 git clone https://github.com/LeeGyeongPil/chroma-salvage
@@ -31,13 +56,7 @@ cd chroma-salvage
 uv run chroma-salvage --version
 ```
 
-출력:
-
-```text
-chroma-salvage 0.1.1
-```
-
-명령으로 설치하려면 `uv tool install git+https://github.com/LeeGyeongPil/chroma-salvage` 를 실행합니다. 이 README 의 명령은 clone 한 폴더에서 `uv run` 으로 실행해 확인했습니다.
+이 README 의 명령은 clone 한 폴더에서 `uv run` 으로 실행해 확인했습니다. 패키지를 설치했다면 `uv run` 없이 `chroma-salvage ...` 로 바로 실행하면 됩니다.
 
 ## 빠르게 시작하기
 

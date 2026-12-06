@@ -23,7 +23,32 @@ If you landed here with one of these errors after changing the chromadb version,
 
 ## Install
 
-Requires Python 3.10+ and [uv](https://docs.astral.sh/uv/) (`curl -LsSf https://astral.sh/uv/install.sh | sh`). `git` is needed to clone the repository (the sample folders live in it).
+Requires Python 3.10+. The package is on PyPI (`chroma-salvage` 0.1.2). Run it without installing, using [uv](https://docs.astral.sh/uv/) (`curl -LsSf https://astral.sh/uv/install.sh | sh`):
+
+```bash
+uvx chroma-salvage inspect ./chroma_db
+```
+
+Or install it as a command with either of these:
+
+```bash
+pipx install chroma-salvage
+# or
+uv tool install chroma-salvage
+chroma-salvage --version
+```
+
+Output:
+
+```text
+chroma-salvage 0.1.2
+```
+
+For the development version, use `uv tool install git+https://github.com/LeeGyeongPil/chroma-salvage`.
+
+### Follow along with the sample folders
+
+The sample folders in `tests/fixtures/` live in the repository, so the Quick start below needs a clone (`git` and uv required):
 
 ```bash
 git clone https://github.com/LeeGyeongPil/chroma-salvage
@@ -31,13 +56,7 @@ cd chroma-salvage
 uv run chroma-salvage --version
 ```
 
-Output:
-
-```text
-chroma-salvage 0.1.1
-```
-
-To install it as a command, run `uv tool install git+https://github.com/LeeGyeongPil/chroma-salvage`. The commands in this README were run from a clone with `uv run`.
+The commands in this README were run from a clone with `uv run`. If you installed the package, run `chroma-salvage ...` directly without `uv run`.
 
 ## Quick start
 
